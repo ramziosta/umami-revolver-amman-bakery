@@ -14,8 +14,8 @@ export async function generateMetadata({
             ? 'كيك ميل كريب في عمّان | أومامي عمّان'
             : 'Mille Crêpe Cakes Amman | Umami Amman',
         description: locale === 'ar'
-            ? 'كيك ميل كريب مصنوع يدويًا في عمّان، الأردن. عشرون طبقة رقيقة كورق الكريب، وكريم دبلومات محضّر منزليًا. كريم بروليه، تيراميسو، سوكسيه برالينيه، زهر البرتقال والفستق، الفراولة والليتشي والكركديه. يُحضَّر حسب الطلب.'
-            : 'Handmade mille crêpe cakes in Amman, Jordan. Twenty paper-thin crêpe layers, house-made diplomat cream. Crème Brûlée, Tiramisu, Succès Praline, Orange Blossom & Pistachio, Strawberry Lychee & Hibiscus. Made to order.',
+            ? 'كيك ميل كريب مصنوع يدويًا في عمّان، الأردن. عشرون طبقة رقيقة كورق الكريب، وكريم دبلومات محضّر منزليًا. فانيليا وسكر مكرمل، تيراميسو، سوكسيه برالينيه، زهر البرتقال والفستق، الفراولة والليتشي والكركديه. يُحضَّر حسب الطلب.'
+            : 'Handmade mille crêpe cakes in Amman, Jordan. Twenty paper-thin crêpe layers, house-made diplomat cream. Vanilla Bean & Burnt Sugar, Tiramisu, Succès Praline, Orange Blossom & Pistachio, Strawberry Lychee & Hibiscus. Made to order.',
         alternates: { canonical: `https://umamiamman.com/${locale}/menu/mille-crepe-cakes` },
     };
 }
