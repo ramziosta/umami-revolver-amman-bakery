@@ -261,21 +261,21 @@ export const categories: Category[] = [
                 weight: t("", ""),
                 variations: [],
             },
-            {
-                id: "raspberry-almond-crepe",
-                itemName: t("Raspberry Almond & White Chocolate Mille Crêpe", "ميل كريب التوت واللوز والشوكولاتة البيضاء"),
-                itemDescription: t(
-                    "Delicate layers of crêpes filled with almond cream, tangy raspberry compote, and a luscious white chocolate ganache.",
-                    "طبقات كريب رقيقة محشوة بكريمة اللوز، وكومبوت التوت المنعش، وغاناش الشوكولاتة البيضاء الغنية."
-                ),
-                images: [{ src: raspberryCrepe, isPrimary: true }],
-                quantityOptions: sizeOptions({ large: 63, medium: 54, le_petit: 47 }),
-                ingredients: t("Flour, sugar, milk, butter, eggs, mascarpone, white chocolate, raspberry, almond", "طحين، سكر، حليب، زبدة، بيض، ماسكاربوني، شوكولاتة بيضاء، توت، لوز"),
-                allergens: t("Gluten, dairy, eggs, nuts", "غلوتين، ألبان، بيض، مكسرات"),
-                seasonal: false,
-                weight: t("", ""),
-                variations: [],
-            },
+            // {
+            //     id: "raspberry-almond-crepe",
+            //     itemName: t("Raspberry Almond & White Chocolate Mille Crêpe", "ميل كريب التوت واللوز والشوكولاتة البيضاء"),
+            //     itemDescription: t(
+            //         "Delicate layers of crêpes filled with almond cream, tangy raspberry compote, and a luscious white chocolate ganache.",
+            //         "طبقات كريب رقيقة محشوة بكريمة اللوز، وكومبوت التوت المنعش، وغاناش الشوكولاتة البيضاء الغنية."
+            //     ),
+            //     images: [{ src: raspberryCrepe, isPrimary: true }],
+            //     quantityOptions: sizeOptions({ large: 63, medium: 54, le_petit: 47 }),
+            //     ingredients: t("Flour, sugar, milk, butter, eggs, mascarpone, white chocolate, raspberry, almond", "طحين، سكر، حليب، زبدة، بيض، ماسكاربوني، شوكولاتة بيضاء، توت، لوز"),
+            //     allergens: t("Gluten, dairy, eggs, nuts", "غلوتين، ألبان، بيض، مكسرات"),
+            //     seasonal: false,
+            //     weight: t("", ""),
+            //     variations: [],
+            // },
         ],
     },
 
