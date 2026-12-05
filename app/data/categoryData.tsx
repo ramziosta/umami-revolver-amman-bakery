@@ -18,7 +18,8 @@ import coconutCake from "@/app/assets/coconut-cake.png";
 import confettiCake from "@/app/assets/funfetti1.jpg";
 import appleTarteTatinCrepe from "@/app/assets/AppleTarteTatin.jpg";
 import caramelPumpkinCrepe from "@/app/assets/PumpkinCaramel.jpg";
-import rummanCrepe from "@/app/assets/Saffron.jpg"
+import rummanCrepe from "@/app/assets/Saffron.jpg";
+import Nukumori from "@/app/assets/Nukumori.jpg";
 import { sizeOptions } from "@/app/data/sizes";
 
 // ── RE-EXPORT TYPES ────────────────────────────────────────────────────────
@@ -70,6 +71,27 @@ export const categories: Category[] = [
                 ingredients: t(
                     "Flour, sugar, milk, butter, eggs, Belcolade dark chocolate (Noir D600 60%), Belcolade milk chocolate (Selection Lait P370 38%), Belcolade dark chocolate (Amber E740 74%), heavy cream, cocoa powder, toasted skim-milk powder, non-diastatic barley malt, fleur de sel",
                     "طحين، سكر، حليب، زبدة، بيض، شوكولاتة داكنة بلكولاد (نوار D600 ٦٠٪)، شوكولاتة حليب بلكولاد (سيليكشن ليه P370 ٣٨٪)، شوكولاتة داكنة بلكولاد (أمبر E740 ٧٤٪)، كريمة ثقيلة، مسحوق كاكاو، مسحوق حليب خالي الدسم محمّص، شعير غير مُنبت، ملح فلور دو سيل"
+                ),
+                allergens: t(
+                    "Gluten, dairy, eggs, soy (chocolate — check supplier), barley (gluten)",
+                    "غلوتين، ألبان، بيض، صويا (الشوكولاتة — يُرجى التأكد من المورد)، شعير (غلوتين)"
+                ),
+                seasonal: false,
+                weight: t("", ""),
+                variations: [],
+            },
+            {
+                id: "nukumori-crepe",
+                itemName: t("Nukumori — Milk Chocolate Namelaka Mille Crêpe", "نوكوموري — ميل كريب بشوكولاتة الحليب والناميلاكا"),
+                itemDescription: t(
+                    "Twenty layers of brown-butter chocolate crêpe with a Belcolade milk chocolate diplomat — a touch of dark, toasted milk, malt and Madagascar vanilla. A hidden namelaka seam at the center. Crowned with glossy malted milk chocolate namelaka, toasted milk crumb and sea salt.",
+                    "عشرون طبقة من كريب الشوكولاتة بالزبدة المحمّصة مع كريمة دبلومات بشوكولاتة الحليب من بلكولاد — لمسة من الشوكولاتة الداكنة، حليب محمّص، مالت وفانيلا مدغشقر. طبقة ناميلاكا مخفية في المنتصف، وتاج من ناميلاكا شوكولاتة الحليب اللامعة مع فتات الحليب المحمّص ورشّة من ملح البحر."
+                ),
+                images: [{ src: Nukumori, isPrimary: true }],
+                quantityOptions: sizeOptions({ large: 63, medium: 54, le_petit: 47 }),
+                ingredients: t(
+                    "Flour, sugar, milk, butter, eggs, Belcolade milk chocolate (Selection Lait P370 38%), dark chocolate 66%, heavy cream, crème fraîche, cocoa powder, cornstarch, toasted skim-milk powder, non-diastatic barley malt, Madagascar vanilla, glucose syrup, gelatin, cocoa butter, sea salt",
+                    "طحين، سكر، حليب، زبدة، بيض، شوكولاتة حليب بلكولاد (سيليكشن ليه P370 ٣٨٪)، شوكولاتة داكنة ٦٦٪، كريمة ثقيلة، كريم فريش، مسحوق كاكاو، نشا الذرة، مسحوق حليب خالي الدسم محمّص، مالت شعير غير إنزيمي، فانيلا مدغشقر، شراب الجلوكوز، جيلاتين، زبدة الكاكاو، ملح البحر"
                 ),
                 allergens: t(
                     "Gluten, dairy, eggs, soy (chocolate — check supplier), barley (gluten)",
