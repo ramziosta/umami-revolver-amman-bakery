@@ -20,6 +20,7 @@ import appleTarteTatinCrepe from "@/app/assets/AppleTarteTatin.jpg";
 import caramelPumpkinCrepe from "@/app/assets/PumpkinCaramel.jpg";
 import rummanCrepe from "@/app/assets/Saffron.jpg";
 import Nukumori from "@/app/assets/Nukumori.jpg";
+import MontBlanc from "@/app/assets/MontBlanc.jpg";
 import { sizeOptions } from "@/app/data/sizes";
 
 // ── RE-EXPORT TYPES ────────────────────────────────────────────────────────
@@ -221,7 +222,7 @@ export const categories: Category[] = [
                     "طحين، سكر، حليب، زبدة، بيض، كريمة، تفاح، سايدر، بهار"
                 ),
                 allergens: t("Gluten, dairy, eggs", "غلوتين، ألبان، بيض"),
-                seasonal: true,
+                seasonal: false,
                 weight: t("", ""),
                 variations: [],
             },
@@ -257,6 +258,27 @@ export const categories: Category[] = [
                     "طحين، نشا الذرة، سكر، حليب، حليب بودرة، كريمة، زبدة، بيض، زعفران، ماء ورد، عصير رمّان، ليمون، جيلاتين، بكتين، جوز، زرشك، بتلات ورد، زبدة كاكاو"
                 ),
                 allergens: t("Gluten, dairy, eggs, tree nuts (walnuts)", "غلوتين، ألبان، بيض، مكسرات (جوز)"),
+                seasonal: true,
+                weight: t("", ""),
+                variations: [],
+            },
+            {
+                id: "mont-blanc-crepe",
+                itemName: t("Mont Blanc — Chestnut & Quince Mille Crêpe", "مون بلان — ميل كريب بالكستناء والسفرجل"),
+                itemDescription: t(
+                    "Twenty layers of brown-butter crêpe with a light chestnut diplomat and two thin lines of slow-cooked quince. A roasted chestnut seam at the center. Crowned with fine chestnut vermicelli touched with cinnamon, a marron glacé and a cube of quince.",
+                    "عشرون طبقة من الكريب بالزبدة المحمّصة مع كريمة دبلومات خفيفة بالكستناء وخيطين رفيعين من السفرجل المطهو ببطء. طبقة من الكستناء المحمّصة في المنتصف، وتاج من خيوط الكستناء الناعمة بلمسة قرفة، مع كستناء مسكّرة ومكعّب من السفرجل."
+                ),
+                images: [{ src: MontBlanc, isPrimary: true }],
+                quantityOptions: sizeOptions({ large: 63, medium: 54, le_petit: 47 }),
+                ingredients: t(
+                    "Chestnuts, flour, cornstarch, sugar, milk, toasted milk powder, butter, eggs, heavy cream, quince, lemon juice, glucose syrup, vanilla, gelatin, cinnamon, powdered sugar, citric acid, sea salt",
+                    "كستناء، طحين، نشا الذرة، سكر، حليب، مسحوق حليب محمّص، زبدة، بيض، كريمة ثقيلة، سفرجل، عصير ليمون، شراب الجلوكوز، فانيلا، جيلاتين، قرفة، سكر بودرة، حمض الستريك، ملح البحر"
+                ),
+                allergens: t(
+                    "Gluten, dairy, eggs, tree nuts (chestnut)",
+                    "غلوتين، ألبان، بيض، مكسرات (كستناء)"
+                ),
                 seasonal: true,
                 weight: t("", ""),
                 variations: [],
