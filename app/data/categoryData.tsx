@@ -140,7 +140,7 @@ export const categories: Category[] = [
                     "عشرون طبقة كريب بزيت الزيتون معطرة بماء الزهر والمستكة المطحونة، محشوة بكريمة دبلومات اللبنة. تُنهى بعسل عجلون الدافئ، والفستق المطحون، وبتلات الورد المجففة. تُترك لترتاح ليلة كاملة."
                 ),
                 images: [{ src: ajloun, isPrimary: true }],
-                quantityOptions: sizeOptions({ large: 58, medium: 50, le_petit: 43 }),
+                quantityOptions: sizeOptions({ large: 63, medium: 54, le_petit: 47 }),
                 ingredients: t(
                     "Flour, olive oil, orange blossom water, mastic, sugar, milk, eggs, labneh, butter, pistachio, honey, rose petals",
                     "طحين، زيت زيتون، ماء زهر، مستكة، سكر، حليب، بيض، لبنة، زبدة، فستق، عسل، بتلات ورد"
